@@ -340,34 +340,38 @@ onMounted(async () => {
   display: flex;
   align-items: center;
   gap: 30px;
-  margin-bottom: 70px;
+  margin-bottom: 15px;
 }
 
 .greenbyte-logo {
-  width: 180px;
+  width: 200px;
   height: auto;
   object-fit: contain;
   border-radius: 12px;
 }
 
 .kopftext h1 {
-  font-size: 36px;
+  font-size: 4rem;
+  font-weight: 700;
   margin-bottom: 8px;
+  color: #C5E1A5;
 }
 
 .kopftext p {
   margin-top: 0;
+  font-size: 1.2rem;
 }
 
 @media (max-width: 600px) {
-  .kopfbereich {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 15px;
-  }
+.kopftext h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #C5E1A5;
+}
 
   .greenbyte-logo {
-    width: 150px;
+    width: 280px;
   }
 }
 
@@ -477,15 +481,15 @@ h2 {
 .ergebniskarten {
   display: flex;
   flex-direction: column;
-  gap: 18px;
-  margin-top: 30px;
+  gap: 12px;
+  margin-top: 10px;
 }
 
 .ergebniskarte {
   background-color: rgba(255, 250, 240, 0.12);
   border: 1px solid rgba(255, 250, 240, 0.25);
   border-radius: 12px;
-  padding: 18px 22px;
+  padding: 12px 20px;
 }
 
 .ergebniskarte h3 {
@@ -547,15 +551,15 @@ h2 {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
-  margin: 20px 0;
+  gap: 8px;
+  margin: 12px 0;
 }
 
 
 .wasserbehaelter {
   position: relative;
-  width: 85px;
-  height: 140px;
+  width: 70px;
+  height: 110px;
   border: 3px solid #91c7cf;
   border-radius: 12px 12px 18px 18px;
   background-color: rgba(185, 225, 235, 0.18);
